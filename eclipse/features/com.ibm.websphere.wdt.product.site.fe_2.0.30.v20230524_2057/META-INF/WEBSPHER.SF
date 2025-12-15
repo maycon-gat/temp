@@ -1,0 +1,63 @@
+Signature-Version: 1.0
+SHA-256-Digest-Manifest-Main-Attributes: z6xEr7jcl3hG5Lr4XWMzuy/2jc0rQ
+ 6OyIVbDEvL5k+4=
+SHA-256-Digest-Manifest: 3JK7vp29AadaZtpleeLYklGEyUsWlq00qwMY2UrCDyU=
+Created-By: 1.7.0 (IBM Corporation)
+
+Name: feature_ru.properties
+SHA-256-Digest: wtfjoaKbmtJCPsmai0i3kfFyuPKucslOLhrZ/kYlgW8=
+
+Name: feature_pl.properties
+SHA-256-Digest: lKhHa7i/4OyUhvo+hQotC64RoKNjbTzUui5K6M5ZRAc=
+
+Name: feature_cs.properties
+SHA-256-Digest: 4TEDxTEF01j4vv9CRIYxS4HDKdsHMQU5ktFXkvGaHNk=
+
+Name: feature_sl.properties
+SHA-256-Digest: vUc0eCYxRHqzEKocOS2pCHVbJljuigQtV8b9vNCJStk=
+
+Name: feature_lt.properties
+SHA-256-Digest: PuIFUgj50L32RM7rY91kZ5TQq8Jb6StoLV9Td0PYJvw=
+
+Name: feature.xml
+SHA-256-Digest: 4pe+Nxt5RLxANBtPkX4nngxUSAbT0upinHAnrwQob6g=
+
+Name: feature_ko.properties
+SHA-256-Digest: 2puv9kOvb/VpjzwI9tJzEhkuQiZctmkkihcBax7wqrE=
+
+Name: feature_de.properties
+SHA-256-Digest: NlpZBMhBVPlYjlZKDlZ1hKgwDu+wmrdvgbIE/hP4+1g=
+
+Name: feature_es.properties
+SHA-256-Digest: OiyOiUaJVDnXqxbagwV+Z2PkItYHlVJkP/DeB4uHwGE=
+
+Name: feature_in.properties
+SHA-256-Digest: 89kA77HfW66XA3s3v999W4+3uwbWc/1vfHhafP3bLEk=
+
+Name: feature_it.properties
+SHA-256-Digest: f/zLBSGFurC9RMRwRMPtUeMs+DreIrJCuskGGfzLZkI=
+
+Name: feature_pt.properties
+SHA-256-Digest: RBWJrJNM8RmABMZf4sHZJqSGS3VFdWbJHvlXUnzfZsY=
+
+Name: feature_ja.properties
+SHA-256-Digest: BEclExzkta6tGFiVymLT586Mz7ylqawWk13vKgT/4Zk=
+
+Name: feature_zh_TW.properties
+SHA-256-Digest: Qyh8FDui0kfgLP3b1XjWM7SNdBPU6MWuFp0+1qti42o=
+
+Name: feature_fr.properties
+SHA-256-Digest: pRm1Bkfn4tWeZOwmqnqi6yfeXqRtwLG9pBHQ8a5a8FY=
+
+Name: feature_zh.properties
+SHA-256-Digest: h6nJHGU7T+DN3ZaZIIIomd0VO2LZYsWmN9x+4hJgCdY=
+
+Name: feature_el.properties
+SHA-256-Digest: YwXhgy6PTets1H6D4gshiFDxezZB+EW9KiyYZUyp2nI=
+
+Name: feature_tr.properties
+SHA-256-Digest: /VJ9qjhuvKzOrhvPJE6lIxnY0+KYu3em6cVA/qeFbe8=
+
+Name: feature.properties
+SHA-256-Digest: gwk2Be9stdiu7zL3xirDyWjiv/fHOJ2E43FG82DgPFY=
+

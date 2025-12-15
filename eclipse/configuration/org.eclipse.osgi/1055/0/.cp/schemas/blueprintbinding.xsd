@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema"
+	xmlns:tns="http://www.ibm.com/blueprintbinding.xsd">
+	<element name="eba-bnd">
+		<complexType>
+			<sequence minOccurs="0" maxOccurs="unbounded">
+				<element name="resource-ref">
+					<complexType>
+						<all>
+							<element name="interface" type="Name" />
+							<element name="id" type="string" minOccurs="0" />
+							<element name="authentication" type="string" minOccurs="0" />
+							<element name="authentication-alias" type="string" minOccurs="0" />
+							<element name="jndi-name" type="string" minOccurs="0" />
+							<element name="sharing-scope" type="string" minOccurs="0" />
+						</all>
+					</complexType>
+				</element>
+			</sequence>
+		</complexType>
+	</element>
+</schema>

@@ -1,0 +1,13 @@
+Manifest-Version: 1.0
+Ant-Version: Apache Ant 1.8.4
+Created-By: 17.0.4.1+1 (Eclipse OpenJ9)
+
+Name: license.html
+SHA-256-Digest: wYXSL2tiR4PIqkgzzzk3s3rNIYB6x7oaoVHweucfRT4=
+
+Name: feature.xml
+SHA-256-Digest: m1qfSz6xmcbzxyS08Z6xdM5Pvhrp1O+fo46haNeJmI4=
+
+Name: feature.properties
+SHA-256-Digest: fYctMJTjbeXATOWkwo7iFbBR9/YSKuxWHrGJCAX30FE=
+

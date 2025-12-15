@@ -1,0 +1,17 @@
+<feature id="com.ibm.xwt.dde.feature" label="%featureName" provider-name="%providerName" version="1.0.601.v2023-03-06_1555">
+
+   <description>
+      %description
+   </description>
+
+   <copyright>
+      %copyright
+   </copyright>
+
+   <license url="%licenseURL">
+      %license
+   </license>
+
+   <plugin download-size="0" id="com.ibm.xwt.dde" install-size="0" unpack="false" version="1.1.401.v2023-03-06_1555"/>
+
+</feature>

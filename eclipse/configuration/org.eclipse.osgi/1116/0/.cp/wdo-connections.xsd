@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema targetNamespace="http://www.ibm.com/websphere/wdo/connections" version="1.0" xmlns:wdo-connections="http://www.ibm.com/websphere/wdo/connections" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <xsd:complexType abstract="true" name="development-connection">
+        <xsd:attribute name="id" type="xsd:string" use="required"/>
+    </xsd:complexType>
+    <xsd:complexType abstract="true" name="runtime-connection">
+        <xsd:attribute name="id" type="xsd:string" use="required"/>
+        <xsd:attribute name="auto-deploy" type="xsd:boolean" default="true" use="optional"/>
+    	<xsd:attribute name="class-location" type="xsd:string"/>
+    </xsd:complexType>
+    <xsd:complexType name="rsc-live-connection">
+        <xsd:complexContent>
+            <xsd:extension base="wdo-connections:development-connection">
+                <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="rsc-imported-database">
+        <xsd:complexContent>
+            <xsd:extension base="wdo-connections:development-connection">
+                <xsd:attribute name="xmi-location" type="xsd:string" use="required"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="datasource-connection">
+        <xsd:complexContent>
+            <xsd:extension base="wdo-connections:runtime-connection">
+                <xsd:attribute name="jndi-name" type="xsd:string" use="required"/>
+                <xsd:attribute name="userid" type="xsd:string" use="optional"/>
+                <xsd:attribute name="password" type="xsd:string" use="optional"/>
+                <xsd:attribute name="resource-reference-name" type="xsd:string"/>
+                <xsd:attribute name="database-name" type="xsd:string" use="required"/>
+                <xsd:attribute name="port-number" type="xsd:int"/>
+                <xsd:attribute name="server-name" type="xsd:string"/>
+                <xsd:attribute name="sql-vendor-type" type="xsd:int"/>
+                <xsd:attribute name="database-location" type="xsd:string" use="optional"/>
+            	<xsd:attribute name="classname" type="xsd:string" use="optional"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="driver-manager-connection">
+        <xsd:complexContent>
+            <xsd:extension base="wdo-connections:runtime-connection">
+                <xsd:attribute name="url" type="xsd:string" use="required"/>
+                <xsd:attribute name="class-name" type="xsd:string" use="required"/>
+                <xsd:attribute name="userid" type="xsd:string" use="optional"/>
+                <xsd:attribute name="password" type="xsd:string" use="optional"/>
+            </xsd:extension>
+        </xsd:complexContent>
+    </xsd:complexType>
+    <xsd:complexType name="connection">
+        <xsd:sequence maxOccurs="1" minOccurs="1">
+            <xsd:element name="development" type="wdo-connections:development-connection"/>
+            <xsd:element name="runtime" type="wdo-connections:runtime-connection"/>
+        </xsd:sequence>
+        <xsd:attribute name="id" type="xsd:string" use="required"/>
+        <xsd:attribute name="dirty" type="xsd:boolean" default="false"/>
+    </xsd:complexType>
+    <xsd:element name="connections">
+        <xsd:complexType>
+            <xsd:sequence maxOccurs="unbounded" minOccurs="0">
+                <xsd:element name="connection" type="wdo-connections:connection"/>
+            </xsd:sequence>
+        </xsd:complexType>
+    </xsd:element>
+</xsd:schema>

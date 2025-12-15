@@ -1,0 +1,21 @@
+Signature-Version: 1.0
+SHA-256-Digest-Manifest-Main-Attributes: 8cetbSuAvYaBwVzJk5R3wDR95BDfJ
+ LCQbXklFRHmhn4=
+SHA-256-Digest-Manifest: f6csI1rTdIQsFp/5yIf072h/F0PG2rmJbHm6LCef0CI=
+Created-By: 1.7.0 (IBM Corporation)
+
+Name: lib/com.ibm.ws.ast.st.standalone.jmx.jar
+SHA-256-Digest: ox8hwYWI/qVvkpRf1gWc47mgrBu9rL+LcJ4ombRHRsw=
+
+Name: .options
+SHA-256-Digest: fsawlFxEaHEL/M90WDMy12Cn9R4hmYn4ckiEOeDp26Q=
+
+Name: plugin.xml
+SHA-256-Digest: Ryhd0WgsoUCikN01TMOUNw6QHVQNUXJP0FN8R0F53Mw=
+
+Name: plugin.properties
+SHA-256-Digest: wjGMj7kH32NHali+Y0JDNliCLl0UR2r2nJ/HLw0pu0A=
+
+Name: wrdWasCore.jar
+SHA-256-Digest: ZCYN7IieGzEThT9ojGK/zXeQgQtXxaY9AUszV6GOh9s=
+

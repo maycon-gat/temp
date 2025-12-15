@@ -1,0 +1,18 @@
+Signature-Version: 1.0
+SHA-256-Digest-Manifest-Main-Attributes: l+d6aC+hBSUYlULZN1aQDQbOXLDVB
+ N0zhofMKbSnfdI=
+SHA-256-Digest-Manifest: k4n/Yuw7DJx0qv60tOzwZtcZmIs5MKEUkf9VHXjw8Ok=
+Created-By: 1.7.0 (IBM Corporation)
+
+Name: com/ibm/ast/ws/jaxws/emitter/jws22/v85/plugin.properties
+SHA-256-Digest: baUpc/id4QXKo0onXzd9oza983Pr2ZAYQ080OioIdqM=
+
+Name: plugin.xml
+SHA-256-Digest: 9yJqNpVRXF1pjD1ePMFQlMJ4On9AaJy9jaF4hJI4EFQ=
+
+Name: plugin.properties
+SHA-256-Digest: QP3xHqDRafnt9gmILC3OIhUJqYboiTJEuWQQ+IBgRFY=
+
+Name: runtime/jaxws-core-jws22-v85.jar
+SHA-256-Digest: H50pm5oz3LqttUyvKtcKw4YfMXgfsDfopn31FHERW1I=
+

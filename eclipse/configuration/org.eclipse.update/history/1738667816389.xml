@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config date="1738667816389" transient="false" version="3.0">
+<site enabled="true" policy="USER-EXCLUDE" updateable="true" url="platform:/base/">
+<feature id="org.eclipse.help" plugin-identifier="org.eclipse.help.base" url="features/org.eclipse.help_2.3.1300.v20230302-0300/" version="2.3.1300.v20230302-0300">
+</feature>
+<feature id="org.eclipse.egit" url="features/org.eclipse.egit_6.5.0.202303070854-r/" version="6.5.0.202303070854-r">
+</feature>
+<feature id="org.jboss.ide.eclipse.as.server.rse.integration.feature" plugin-identifier="org.jboss.ide.eclipse.as.rse.ui" url="features/org.jboss.ide.eclipse.as.server.rse.integration.feature_3.10.0.v20221212-1947/" version="3.10.0.v20221212-1947">
+</feature>
+<feature id="org.eclipse.wst.common_core.feature" url="features/org.eclipse.wst.common_core.feature_3.23.0.v202304222306/" version="3.23.0.v202304222306">
+</feature>
+<feature id="org.eclipse.ecf.core.ssl.feature" url="features/org.eclipse.ecf.core.ssl.feature_1.1.501.v20230507-1921/" version="1.1.501.v20230507-1921">
+</feature>
+<feature id="org.eclipse.m2e.lemminx.feature" url="features/org.eclipse.m2e.lemminx.feature_2.0.3.20230202-1631/" version="2.0.3.20230202-1631">
+</feature>
+<feature id="org.eclipse.gef" url="features/org.eclipse.gef_3.17.0.202308311129/" version="3.17.0.202308311129">
+</feature>
+<feature id="com.ibm.websphere.ast.st.v85.wdt.fe" url="features/com.ibm.websphere.ast.st.v85.wdt.fe_1.1.1.v20230524_2057/" version="1.1.1.v20230524_2057">
+</feature>
+<feature id="org.eclipse.jpt.jpa.feature" plugin-identifier="org.eclipse.jpt.jpa.branding" url="features/org.eclipse.jpt.jpa.feature_3.6.1.v202301061019/" version="3.6.1.v202301061019">
+</feature>
+<feature id="org.eclipse.datatools.enablement.sdk.feature" plugin-identifier="org.eclipse.datatools.enablement.finfo" url="features/org.eclipse.datatools.enablement.sdk.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="com.ibm.wdt.restapi.documentation.feature" url="features/com.ibm.wdt.restapi.documentation.feature_1.0.2.v20230524_2057/" version="1.0.2.v20230524_2057">
+</feature>
+<feature id="org.eclipse.oomph.p2" url="features/org.eclipse.oomph.p2_1.25.0.v20230304-1248/" version="1.25.0.v20230304-1248">
+</feature>
+<feature id="org.eclipse.tm.terminal.view.feature" plugin-identifier="org.eclipse.tm.terminal.view.ui" url="features/org.eclipse.tm.terminal.view.feature_11.1.0.202212091724/" version="11.1.0.202212091724">
+</feature>
+<feature id="org.eclipse.emf.codegen.ui" url="features/org.eclipse.emf.codegen.ui_2.25.0.v20230211-1150/" version="2.25.0.v20230211-1150">
+</feature>
+<feature id="org.eclipse.datatools.enablement.sqlite.feature" plugin-identifier="org.eclipse.datatools.enablement.finfo" url="features/org.eclipse.datatools.enablement.sqlite.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.datatools.sqldevtools.ddl.feature" url="features/org.eclipse.datatools.sqldevtools.ddl.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="com.ibm.ws.ast.wsfp.v85.rad.tools" url="features/com.ibm.ws.ast.wsfp.v85.rad.tools_2.0.0.v20230524_2057/" version="2.0.0.v20230524_2057">
+</feature>
+<feature id="org.eclipse.emf.converter" url="features/org.eclipse.emf.converter_2.19.0.v20230211-1150/" version="2.19.0.v20230211-1150">
+</feature>
+<feature id="org.eclipse.jst.ws.jaxws_userdoc.feature" url="features/org.eclipse.jst.ws.jaxws_userdoc.feature_1.0.403.v201909051708/" version="1.0.403.v201909051708">
+</feature>
+<feature id="org.eclipse.ecf.filetransfer.feature" url="features/org.eclipse.ecf.filetransfer.feature_3.14.1800.v20230422-0242/" version="3.14.1800.v20230422-0242">
+</feature>
+<feature id="com.ibm.ccl.ua.wizards.feature" url="features/com.ibm.ccl.ua.wizards.feature_1.2.2.v20130508_2218/" version="1.2.2.v20130508_2218">
+</feature>
+<feature id="org.eclipse.datatools.enablement.postgresql.feature" plugin-identifier="org.eclipse.datatools.enablement.finfo" url="features/org.eclipse.datatools.enablement.postgresql.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.datatools.enablement.oda.designer.feature" plugin-identifier="org.eclipse.datatools.enablement.oda.xml.ui" url="features/org.eclipse.datatools.enablement.oda.designer.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.wst.web_core.feature" url="features/org.eclipse.wst.web_core.feature_3.29.0.v202301190221/" version="3.29.0.v202301190221">
+</feature>
+<feature id="com.ibm.osgi.wdt.feature" plugin-identifier="com.ibm.etools.aries.core" url="features/com.ibm.osgi.wdt.feature_2023.0.100.v20230524_2057/" version="2023.0.100.v20230524_2057">
+</feature>
+<feature id="com.ibm.etools.aries.maven.ui.feature" url="features/com.ibm.etools.aries.maven.ui.feature_1.5.200.v20230524_2057/" version="1.5.200.v20230524_2057">
+</feature>
+<feature id="com.ibm.jee.jpa.common.feature.eclipse46" url="features/com.ibm.jee.jpa.common.feature.eclipse46_2.0.1.v20230524_2057/" version="2.0.1.v20230524_2057">
+</feature>
+<feature id="com.ibm.etools.webtools.json.feature" url="features/com.ibm.etools.webtools.json.feature_1.0.100.v20230524_2057/" version="1.0.100.v20230524_2057">
+</feature>
+<feature id="org.eclipse.datatools.connectivity.oda.designer.core.feature" plugin-identifier="org.eclipse.datatools.connectivity.oda.design.ui" url="features/org.eclipse.datatools.connectivity.oda.designer.core.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="com.ibm.ast.ws.jaxws.mars.feature" url="features/com.ibm.ast.ws.jaxws.mars.feature_1.0.200.v20230524_2057/" version="1.0.200.v20230524_2057">
+</feature>
+<feature id="org.jboss.tools.jmx.feature" plugin-identifier="org.jboss.tools.jmx.ui" url="features/org.jboss.tools.jmx.feature_1.10.400.v20230607-1320/" version="1.10.400.v20230607-1320">
+</feature>
+<feature id="org.eclipse.m2e.wtp.jsf.feature" plugin-identifier="org.eclipse.m2e.wtp.jsf" url="features/org.eclipse.m2e.wtp.jsf.feature_1.6.0.20230118-0812/" version="1.6.0.20230118-0812">
+</feature>
+<feature id="org.eclipse.datatools.enablement.jdbc.feature" plugin-identifier="org.eclipse.datatools.enablement.sybase" url="features/org.eclipse.datatools.enablement.jdbc.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.emf.mapping" url="features/org.eclipse.emf.mapping_2.15.0.v20230211-1150/" version="2.15.0.v20230211-1150">
+</feature>
+<feature id="com.ibm.ws.ast.rad.tools" url="features/com.ibm.ws.ast.rad.tools_1.1.500.v20230524_2057/" version="1.1.500.v20230524_2057">
+</feature>
+<feature id="org.eclipse.equinox.p2.user.ui" url="features/org.eclipse.equinox.p2.user.ui_2.4.1900.v20230120-0604/" version="2.4.1900.v20230120-0604">
+</feature>
+<feature id="org.eclipse.wst.common.fproj" plugin-identifier="org.eclipse.wst.common.project.facet.core" url="features/org.eclipse.wst.common.fproj_3.7.4.v202303031844/" version="3.7.4.v202303031844">
+</feature>
+<feature id="org.eclipse.emf.ecore" url="features/org.eclipse.emf.ecore_2.35.0.v20230829-0934/" version="2.35.0.v20230829-0934">
+</feature>
+<feature id="com.ibm.ws.ast.batch.webservices" url="features/com.ibm.ws.ast.batch.webservices_2.100.101.v20230524_2057/" version="2.100.101.v20230524_2057">
+</feature>
+<feature id="org.eclipse.datatools.intro" url="features/org.eclipse.datatools.intro_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.jst.common.fproj.enablement.jdt" plugin-identifier="org.eclipse.jst.common.project.facet.core" url="features/org.eclipse.jst.common.fproj.enablement.jdt_3.29.0.v202301170743/" version="3.29.0.v202301170743">
+</feature>
+<feature id="com.ibm.jee.was.descriptors.feature" url="features/com.ibm.jee.was.descriptors.feature_1.0.200.v20230524_2057/" version="1.0.200.v20230524_2057">
+</feature>
+<feature id="com.ibm.ws.st.was.tools.common.core" url="features/com.ibm.ws.st.was.tools.common.core_1.0.5.v2023-03-06_1555/" version="1.0.5.v2023-03-06_1555">
+</feature>
+<feature id="org.eclipse.jgit" url="features/org.eclipse.jgit_6.5.0.202303070854-r/" version="6.5.0.202303070854-r">
+</feature>
+<feature id="org.eclipse.datatools.sqldevtools.results.feature" url="features/org.eclipse.datatools.sqldevtools.results.feature_1.14.201.202107061424/" version="1.14.201.202107061424">
+</feature>
+<feature id="org.eclipse.mylyn.wikitext_feature" plugin-identifier="org.eclipse.mylyn.wikitext" url="features/org.eclipse.mylyn.wikitext_feature_3.0.46.202301111837/" version="3.0.46.202301111837">
+</feature>
+<feature id="org.eclipse.jpt.jaxb.feature" plugin-identifier="org.eclipse.jpt.jaxb.branding" url="features/org.eclipse.jpt.jaxb.feature_1.5.201.v202301061019/" version="1.5.201.v202301061019">
+</feature>
+<feature id="org.eclipse.emf.mapping.ecore.editor" url="features/org.eclipse.emf.mapping.ecore.editor_2.16.0.v20230211-1150/" version="2.16.0.v20230211-1150">
+</feature>
+<feature id="com.ibm.ws.bla.management.core.feature" url="features/com.ibm.ws.bla.management.core.feature_1.1.600.v20230524_2057/" version="1.1.600.v20230524_2057">
+</feature>
+<feature id="org.eclipse.datatools.enablement.feature" plugin-identifier="org.eclipse.datatools.enablement.finfo" url="features/org.eclipse.datatools.enablement.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="com.ibm.etools.annotations.feature" url="features/com.ibm.etools.annotations.feature_1.0.413.v20230524_2057/" version="1.0.413.v20230524_2057">
+</feature>
+<feature id="com.ibm.support.trace.feature" url="features/com.ibm.support.trace.feature_1.0.200.v20230524_2057/" version="1.0.200.v20230524_2057">
+</feature>
+<feature id="org.eclipse.datatools.enablement.jdt.feature" plugin-identifier="org.eclipse.datatools.enablement.jdt.classpath" url="features/org.eclipse.datatools.enablement.jdt.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="com.ibm.ccl.ws.jaxws.gstc.core" url="features/com.ibm.ccl.ws.jaxws.gstc.core_1.0.400.v20230524_2057/" version="1.0.400.v20230524_2057">
+</feature>
+<feature id="org.eclipse.jst.server_adapters.ext.feature" url="features/org.eclipse.jst.server_adapters.ext.feature_3.4.600.v202302192144/" version="3.4.600.v202302192144">
+</feature>
+<feature id="org.eclipse.datatools.enablement.mysql.feature" plugin-identifier="org.eclipse.datatools.enablement.finfo" url="features/org.eclipse.datatools.enablement.mysql.feature_1.14.103.202107071900/" version="1.14.103.202107071900">
+</feature>
+<feature id="org.eclipse.datatools.enablement.msft.feature" plugin-identifier="org.eclipse.datatools.enablement.finfo" url="features/org.eclipse.datatools.enablement.msft.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="com.ibm.helpwar.doc.feature" url="features/com.ibm.helpwar.doc.feature_1.1.100.v20121212_0720/" version="1.1.100.v20121212_0720">
+</feature>
+<feature id="org.eclipse.m2e.wtp.jpa.feature" plugin-identifier="org.eclipse.m2e.wtp.jpa" url="features/org.eclipse.m2e.wtp.jpa.feature_1.6.0.20230118-0812/" version="1.6.0.20230118-0812">
+</feature>
+<feature id="com.ibm.propertygroup.feature" url="features/com.ibm.propertygroup.feature_6.6.201.v20230524_2057/" version="6.6.201.v20230524_2057">
+</feature>
+<feature id="org.eclipse.equinox.p2.core.feature" url="features/org.eclipse.equinox.p2.core.feature_1.6.1700.v20230120-0604/" version="1.6.1700.v20230120-0604">
+</feature>
+<feature id="com.ibm.etools.annotations.ui.feature.eclipse43" url="features/com.ibm.etools.annotations.ui.feature.eclipse43_1.300.103.v20230524_2057/" version="1.300.103.v20230524_2057">
+</feature>
+<feature id="com.ibm.ut.ic.server.feature" url="features/com.ibm.ut.ic.server.feature_1.2.1.v20130508_2218/" version="1.2.1.v20130508_2218">
+</feature>
+<feature id="com.ibm.help.common.feature" url="features/com.ibm.help.common.feature_7.6.0.v20130521_2201/" version="7.6.0.v20130521_2201">
+</feature>
+<feature id="com.ibm.ws.ast.rat.v85.webservices" url="features/com.ibm.ws.ast.rat.v85.webservices_1.0.150.v20230524_2057/" version="1.0.150.v20230524_2057">
+</feature>
+<feature id="com.ibm.xwt.dde.feature" url="features/com.ibm.xwt.dde.feature_1.0.601.v2023-03-06_1555/" version="1.0.601.v2023-03-06_1555">
+</feature>
+<feature id="org.eclipse.ecf.filetransfer.ssl.feature" url="features/org.eclipse.ecf.filetransfer.ssl.feature_1.1.401.v20230422-0242/" version="1.1.401.v20230422-0242">
+</feature>
+<feature id="org.eclipse.jst.ws.jaxws.feature" plugin-identifier="org.eclipse.jst.ws.jaxws.core" url="features/org.eclipse.jst.ws.jaxws.feature_1.2.800.v202212030959/" version="1.2.800.v202212030959">
+</feature>
+<feature id="org.eclipse.datatools.connectivity.doc.user" url="features/org.eclipse.datatools.connectivity.doc.user_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.datatools.sqldevtools.sqlbuilder.feature" url="features/org.eclipse.datatools.sqldevtools.sqlbuilder.feature_1.14.201.202107090755/" version="1.14.201.202107090755">
+</feature>
+<feature id="org.eclipse.userstorage" url="features/org.eclipse.userstorage_1.2.0.v20210517-0327/" version="1.2.0.v20210517-0327">
+</feature>
+<feature id="org.eclipse.emf.edit" url="features/org.eclipse.emf.edit_2.20.0.v20230828-0616/" version="2.20.0.v20230828-0616">
+</feature>
+<feature id="org.eclipse.jst.server_userdoc.feature" url="features/org.eclipse.jst.server_userdoc.feature_3.3.300.v201901310132/" version="3.3.300.v201901310132">
+</feature>
+<feature id="org.eclipse.wst.json_ui.feature" plugin-identifier="org.eclipse.wst.json.ui" url="features/org.eclipse.wst.json_ui.feature_1.1.10.v202211200019/" version="1.1.10.v202211200019">
+</feature>
+<feature id="org.eclipse.emf.databinding.edit" url="features/org.eclipse.emf.databinding.edit_1.10.0.v20230211-1150/" version="1.10.0.v20230211-1150">
+</feature>
+<feature id="org.eclipse.emf.codegen.ecore" url="features/org.eclipse.emf.codegen.ecore_2.35.0.v20230801-1141/" version="2.35.0.v20230801-1141">
+</feature>
+<feature id="org.eclipse.m2e.feature" plugin-identifier="org.eclipse.m2e.core" url="features/org.eclipse.m2e.feature_2.2.1.20230307-1553/" version="2.2.1.20230307-1553">
+</feature>
+<feature id="org.jboss.tools.archives.scanner.feature" url="features/org.jboss.tools.archives.scanner.feature_3.6.400.v20220706-1609/" version="3.6.400.v20220706-1609">
+</feature>
+<feature id="org.eclipse.m2e.pde.feature" plugin-identifier="org.eclipse.m2e.core" url="features/org.eclipse.m2e.pde.feature_2.2.0.20230216-0415/" version="2.2.0.20230216-0415">
+</feature>
+<feature id="com.ibm.websphere.wdt.st.v85" plugin-identifier="com.ibm.ws.ast.st.v85.wdt" url="features/com.ibm.websphere.wdt.st.v85_2023.0.100.v20230524_2057/" version="2023.0.100.v20230524_2057">
+</feature>
+<feature id="org.eclipse.wst.server_core.feature" url="features/org.eclipse.wst.server_core.feature_3.4.0.v202308172116/" version="3.4.0.v202308172116">
+</feature>
+<feature id="org.eclipse.datatools.connectivity.oda.feature" plugin-identifier="org.eclipse.datatools.connectivity.oda" url="features/org.eclipse.datatools.connectivity.oda.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="com.ibm.ws.st.jee.tools.feature" url="features/com.ibm.ws.st.jee.tools.feature_1.0.101.v20230524_2057/" version="1.0.101.v20230524_2057">
+</feature>
+<feature id="org.jboss.ide.eclipse.as.serverAdapter.wtp.feature" url="features/org.jboss.ide.eclipse.as.serverAdapter.wtp.feature_3.10.0.v20221212-1947/" version="3.10.0.v20221212-1947">
+</feature>
+<feature id="org.eclipse.wst.server_adapters.feature" url="features/org.eclipse.wst.server_adapters.feature_3.2.1200.v202301120749/" version="3.2.1200.v202301120749">
+</feature>
+<feature id="com.ibm.etools.maven.javaee.feature" url="features/com.ibm.etools.maven.javaee.feature_1.2.0.v20230524_2057/" version="1.2.0.v20230524_2057">
+</feature>
+<feature id="org.eclipse.wst.common_ui.feature" url="features/org.eclipse.wst.common_ui.feature_3.29.0.v202301170743/" version="3.29.0.v202301170743">
+</feature>
+<feature id="com.ibm.osgi.cshelp.feature" url="features/com.ibm.osgi.cshelp.feature_1.5.0.v20130517_1801/" version="1.5.0.v20130517_1801">
+</feature>
+<feature id="org.eclipse.datatools.sqldevtools.data.feature" url="features/org.eclipse.datatools.sqldevtools.data.feature_1.14.201.202107090755/" version="1.14.201.202107090755">
+</feature>
+<feature id="com.ibm.wdt.preferences.feature" url="features/com.ibm.wdt.preferences.feature_1.0.201.v20230524_2057/" version="1.0.201.v20230524_2057">
+</feature>
+<feature id="com.ibm.etools.aries.rad.ext.ui.feature" url="features/com.ibm.etools.aries.rad.ext.ui.feature_1.6.2.v20230524_2057/" version="1.6.2.v20230524_2057">
+</feature>
+<feature id="com.ibm.ws.ast.rat.v9.runtime" url="features/com.ibm.ws.ast.rat.v9.runtime_1.0.0.v20230524_2057/" version="1.0.0.v20230524_2057">
+</feature>
+<feature id="org.eclipse.ecf.filetransfer.httpclient5.feature" url="features/org.eclipse.ecf.filetransfer.httpclient5.feature_1.1.701.v20230423-0417/" version="1.1.701.v20230423-0417">
+</feature>
+<feature id="org.eclipse.emf.common.ui" url="features/org.eclipse.emf.common.ui_2.20.0.v20230211-1150/" version="2.20.0.v20230211-1150">
+</feature>
+<feature id="org.eclipse.emf.mapping.ui" url="features/org.eclipse.emf.mapping.ui_2.15.0.v20230211-1150/" version="2.15.0.v20230211-1150">
+</feature>
+<feature id="org.eclipse.wst.web_userdoc.feature" url="features/org.eclipse.wst.web_userdoc.feature_3.18.0.v202004271556/" version="3.18.0.v202004271556">
+</feature>
+<feature id="com.ibm.ws.ast.wsfp.v85" url="features/com.ibm.ws.ast.wsfp.v85_2.0.201.v20230524_2057/" version="2.0.201.v20230524_2057">
+</feature>
+<feature id="com.ibm.wdt.javaee.feature" url="features/com.ibm.wdt.javaee.feature_1.0.401.v20230524_2057/" version="1.0.401.v20230524_2057">
+</feature>
+<feature id="org.jboss.ide.eclipse.archives.feature" plugin-identifier="org.jboss.ide.eclipse.archives.ui" url="features/org.jboss.ide.eclipse.archives.feature_3.6.400.v20220914-1109/" version="3.6.400.v20220914-1109">
+</feature>
+<feature id="org.eclipse.wildwebdeveloper.xml.feature" url="features/org.eclipse.wildwebdeveloper.xml.feature_1.0.2.202301201156/" version="1.0.2.202301201156">
+</feature>
+<feature id="org.eclipse.datatools.connectivity.oda.designer.feature" plugin-identifier="org.eclipse.datatools.connectivity.oda.design.ui" url="features/org.eclipse.datatools.connectivity.oda.designer.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.tips.feature" url="features/org.eclipse.tips.feature_0.3.100.v20230109-1247/" version="0.3.100.v20230109-1247">
+</feature>
+<feature id="org.eclipse.datatools.enablement.ibm.feature" plugin-identifier="org.eclipse.datatools.enablement.ibm" url="features/org.eclipse.datatools.enablement.ibm.feature_1.14.103.202103070014/" version="1.14.103.202103070014">
+</feature>
+<feature id="com.ibm.jee.bean.validation.feature" url="features/com.ibm.jee.bean.validation.feature_1.0.4.v20230524_2057/" version="1.0.4.v20230524_2057">
+</feature>
+<feature id="org.eclipse.wst.ws_ui.feature" url="features/org.eclipse.wst.ws_ui.feature_3.31.0.v202308010326/" version="3.31.0.v202308010326">
+</feature>
+<feature id="com.ibm.etools.aries.websphere.v85.core.feature" url="features/com.ibm.etools.aries.websphere.v85.core.feature_1.5.300.v20230524_2057/" version="1.5.300.v20230524_2057">
+</feature>
+<feature id="org.eclipse.ecf.core.feature" url="features/org.eclipse.ecf.core.feature_1.6.1.v20230507-1923/" version="1.6.1.v20230507-1923">
+</feature>
+<feature id="org.eclipse.wst.server_ui.feature" url="features/org.eclipse.wst.server_ui.feature_3.3.1800.v202308172116/" version="3.3.1800.v202308172116">
+</feature>
+<feature id="org.eclipse.jpt.common.eclipselink.feature" plugin-identifier="org.eclipse.jpt.common.eclipselink.branding" url="features/org.eclipse.jpt.common.eclipselink.feature_1.3.200.v202208190239/" version="1.3.200.v202208190239">
+</feature>
+<feature id="org.eclipse.datatools.sqldevtools.schemaobjecteditor.feature" url="features/org.eclipse.datatools.sqldevtools.schemaobjecteditor.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="com.ibm.ws.st.tools.common.core" url="features/com.ibm.ws.st.tools.common.core_1.0.15.v20230524_2057/" version="1.0.15.v20230524_2057">
+</feature>
+<feature id="org.eclipse.justj.epp" url="features/org.eclipse.justj.epp_17.0.0.v20230203-0825/" version="17.0.0.v20230203-0825">
+</feature>
+<feature id="com.ibm.web.cshelp.doc.feature" url="features/com.ibm.web.cshelp.doc.feature_7.2.300.v20130130_1011/" version="7.2.300.v20130130_1011">
+</feature>
+<feature id="org.eclipse.datatools.connectivity.feature" plugin-identifier="org.eclipse.datatools.connectivity" url="features/org.eclipse.datatools.connectivity.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.jst.web_js_support.feature" url="features/org.eclipse.jst.web_js_support.feature_3.29.0.v202302070745/" version="3.29.0.v202302070745">
+</feature>
+<feature id="com.ibm.etools.javaee.editors.feature.eclipse43" url="features/com.ibm.etools.javaee.editors.feature.eclipse43_1.1.702.v20230524_2057/" version="1.1.702.v20230524_2057">
+</feature>
+<feature id="com.ibm.ws.ast.wsfp.rad.tools.common" url="features/com.ibm.ws.ast.wsfp.rad.tools.common_2.100.100.v20230524_2057/" version="2.100.100.v20230524_2057">
+</feature>
+<feature id="com.ibm.ws.ast.rat.v85.common" url="features/com.ibm.ws.ast.rat.v85.common_1.1.100.v20230524_2057/" version="1.1.100.v20230524_2057">
+</feature>
+<feature id="org.eclipse.wst.jsdt.feature" plugin-identifier="org.eclipse.wst.jsdt.ui" url="features/org.eclipse.wst.jsdt.feature_2.4.500.v202307190318/" version="2.4.500.v202307190318">
+</feature>
+<feature id="org.eclipse.tm.terminal.connector.ssh.feature" plugin-identifier="org.eclipse.tm.terminal.connector.ssh" url="features/org.eclipse.tm.terminal.connector.ssh.feature_11.1.0.202212091724/" version="11.1.0.202212091724">
+</feature>
+<feature id="com.ibm.jee.was.descriptors.ui.feature" url="features/com.ibm.jee.was.descriptors.ui.feature_1.0.250.v20230524_2057/" version="1.0.250.v20230524_2057">
+</feature>
+<feature id="org.eclipse.jsf.feature" url="features/org.eclipse.jsf.feature_3.11.0.v202301080219/" version="3.11.0.v202301080219">
+</feature>
+<feature id="org.eclipse.wst.xml_core.feature" url="features/org.eclipse.wst.xml_core.feature_3.29.0.v202301190221/" version="3.29.0.v202301190221">
+</feature>
+<feature id="org.eclipse.buildship" plugin-identifier="org.eclipse.buildship.branding" url="features/org.eclipse.buildship_3.1.6.v20220511-1359/" version="3.1.6.v20220511-1359">
+</feature>
+<feature id="org.eclipse.wst.web_ui.feature" plugin-identifier="org.eclipse.wst.web.ui" url="features/org.eclipse.wst.web_ui.feature_3.29.0.v202301190221/" version="3.29.0.v202301190221">
+</feature>
+<feature id="org.eclipse.datatools.common.doc.user" url="features/org.eclipse.datatools.common.doc.user_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.tm.terminal.connector.telnet.feature" url="features/org.eclipse.tm.terminal.connector.telnet.feature_11.1.0.202212091724/" version="11.1.0.202212091724">
+</feature>
+<feature id="com.ibm.ws.ast.base.jpa.eclipse43" url="features/com.ibm.ws.ast.base.jpa.eclipse43_1.400.200.v20230524_2057/" version="1.400.200.v20230524_2057">
+</feature>
+<feature id="org.eclipse.datatools.enablement.hsqldb.feature" plugin-identifier="org.eclipse.datatools.enablement.finfo" url="features/org.eclipse.datatools.enablement.hsqldb.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.datatools.sqltools.doc.user" url="features/org.eclipse.datatools.sqltools.doc.user_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="com.ibm.xwt.ws.common.feature" url="features/com.ibm.xwt.ws.common.feature_1.100.0.v20230524_2057/" version="1.100.0.v20230524_2057">
+</feature>
+<feature id="org.eclipse.m2e.wtp.feature" plugin-identifier="org.eclipse.m2e.wtp" url="features/org.eclipse.m2e.wtp.feature_1.6.0.20230118-0812/" version="1.6.0.20230118-0812">
+</feature>
+<feature id="org.eclipse.jpt.common.feature" plugin-identifier="org.eclipse.jpt.common.branding" url="features/org.eclipse.jpt.common.feature_1.5.100.v202301061019/" version="1.5.100.v202301061019">
+</feature>
+<feature id="org.eclipse.jst.enterprise_userdoc.feature" url="features/org.eclipse.jst.enterprise_userdoc.feature_3.23.0.v202107101916/" version="3.23.0.v202107101916">
+</feature>
+<feature id="org.eclipse.jgit.http.apache" url="features/org.eclipse.jgit.http.apache_6.5.0.202303070854-r/" version="6.5.0.202303070854-r">
+</feature>
+<feature id="org.eclipse.emf.edit.ui" url="features/org.eclipse.emf.edit.ui_2.25.0.v20230211-1150/" version="2.25.0.v20230211-1150">
+</feature>
+<feature id="org.eclipse.rcp" url="features/org.eclipse.rcp_4.27.0.v20230302-0300/" version="4.27.0.v20230302-0300">
+</feature>
+<feature id="org.eclipse.wildwebdeveloper.feature" url="features/org.eclipse.wildwebdeveloper.feature_1.0.2.202302250247/" version="1.0.2.202302250247">
+</feature>
+<feature id="com.ibm.etools.common.migration.feature" url="features/com.ibm.etools.common.migration.feature_1.1.0.v20230524_2057/" version="1.1.0.v20230524_2057">
+</feature>
+<feature id="org.eclipse.jpt.jaxb.eclipselink.feature" plugin-identifier="org.eclipse.jpt.jaxb.eclipselink.branding" url="features/org.eclipse.jpt.jaxb.eclipselink.feature_1.4.203.v202104080213/" version="1.4.203.v202104080213">
+</feature>
+<feature id="org.eclipse.wst.xml_userdoc.feature" url="features/org.eclipse.wst.xml_userdoc.feature_3.18.0.v202004271556/" version="3.18.0.v202004271556">
+</feature>
+<feature id="org.jboss.ide.eclipse.as.archives.integration.feature" plugin-identifier="org.jboss.ide.eclipse.archives.webtools" url="features/org.jboss.ide.eclipse.as.archives.integration.feature_3.10.0.v20221212-1947/" version="3.10.0.v20221212-1947">
+</feature>
+<feature id="com.ibm.websphere.wdt.st.common" url="features/com.ibm.websphere.wdt.st.common_1.0.400.v20230524_2057/" version="1.0.400.v20230524_2057">
+</feature>
+<feature id="org.eclipse.jgit.gpg.bc" url="features/org.eclipse.jgit.gpg.bc_6.5.0.202303070854-r/" version="6.5.0.202303070854-r">
+</feature>
+<feature id="com.ibm.ws.ast.batch.common" url="features/com.ibm.ws.ast.batch.common_2.3.103.v20230524_2057/" version="2.3.103.v20230524_2057">
+</feature>
+<feature id="com.ibm.etools.aries.websphere.ui.feature" url="features/com.ibm.etools.aries.websphere.ui.feature_1.6.2.v20230524_2057/" version="1.6.2.v20230524_2057">
+</feature>
+<feature id="org.eclipse.datatools.enablement.apache.derby.feature" plugin-identifier="org.eclipse.datatools.enablement.sybase" url="features/org.eclipse.datatools.enablement.apache.derby.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.jst.server_ui.feature" url="features/org.eclipse.jst.server_ui.feature_3.4.500.v202103180201/" version="3.4.500.v202103180201">
+</feature>
+<feature id="com.ibm.etools.webservice.finder.ui.feature" url="features/com.ibm.etools.webservice.finder.ui.feature_1.0.250.v20230524_2057/" version="1.0.250.v20230524_2057">
+</feature>
+<feature id="com.ibm.etools.aries.v43.feature" url="features/com.ibm.etools.aries.v43.feature_1.0.0.v20230524_2057/" version="1.0.0.v20230524_2057">
+</feature>
+<feature id="org.eclipse.wildwebdeveloper.embedder.node.feature" url="features/org.eclipse.wildwebdeveloper.embedder.node.feature_1.0.2.202302072133/" version="1.0.2.202302072133">
+</feature>
+<feature id="org.eclipse.jdt" url="features/org.eclipse.jdt_3.19.0.v20230302-0300/" version="3.19.0.v20230302-0300">
+</feature>
+<feature id="org.eclipse.emf.common" url="features/org.eclipse.emf.common_2.30.0.v20230810-0713/" version="2.30.0.v20230810-0713">
+</feature>
+<feature id="org.eclipse.jst.ws.cxf.feature" plugin-identifier="org.eclipse.jst.ws.cxf.core" url="features/org.eclipse.jst.ws.cxf.feature_1.1.900.v202212030959/" version="1.1.900.v202212030959">
+</feature>
+<feature id="org.eclipse.datatools.enablement.sybase.feature" plugin-identifier="org.eclipse.datatools.enablement.sybase" url="features/org.eclipse.datatools.enablement.sybase.feature_1.14.201.202107090755/" version="1.14.201.202107090755">
+</feature>
+<feature id="com.ibm.ws.base.webservices" url="features/com.ibm.ws.base.webservices_2.0.101.v20230524_2057/" version="2.0.101.v20230524_2057">
+</feature>
+<feature id="com.ibm.etools.aries.core.feature" url="features/com.ibm.etools.aries.core.feature_1.7.602.v20230524_2057/" version="1.7.602.v20230524_2057">
+</feature>
+<feature id="org.eclipse.datatools.sqldevtools.feature" plugin-identifier="org.eclipse.datatools.sqltools.common.ui" url="features/org.eclipse.datatools.sqldevtools.feature_1.14.201.202107090755/" version="1.14.201.202107090755">
+</feature>
+<feature id="org.eclipse.datatools.modelbase.feature" plugin-identifier="org.eclipse.datatools.modelbase.sql" url="features/org.eclipse.datatools.modelbase.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.oomph.setup" url="features/org.eclipse.oomph.setup_1.27.0.v20230304-1248/" version="1.27.0.v20230304-1248">
+</feature>
+<feature id="com.ibm.etools.j2ee.common" url="features/com.ibm.etools.j2ee.common_7.0.551.v20230524_2057/" version="7.0.551.v20230524_2057">
+</feature>
+<feature id="org.eclipse.datatools.sdk.feature" plugin-identifier="org.eclipse.datatools.sdk" url="features/org.eclipse.datatools.sdk.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="com.ibm.etools.slickui.feature" url="features/com.ibm.etools.slickui.feature_1.1.100.v20230524_2057/" version="1.1.100.v20230524_2057">
+</feature>
+<feature id="com.ibm.ccl.ws.jaxws.gstc.ui" url="features/com.ibm.ccl.ws.jaxws.gstc.ui_2.0.0.v20230524_2057/" version="2.0.0.v20230524_2057">
+</feature>
+<feature id="org.eclipse.jst.web_ui.feature" url="features/org.eclipse.jst.web_ui.feature_3.29.0.v202302070745/" version="3.29.0.v202302070745">
+</feature>
+<feature id="org.eclipse.wst.xsl.feature" plugin-identifier="org.eclipse.wst.xsl" url="features/org.eclipse.wst.xsl.feature_1.3.1400.v202302070714/" version="1.3.1400.v202302070714">
+</feature>
+<feature id="com.ibm.etools.project.explorer.feature" url="features/com.ibm.etools.project.explorer.feature_1.0.201.v20230524_2057/" version="1.0.201.v20230524_2057">
+</feature>
+<feature id="org.eclipse.jst.enterprise_ui.feature" plugin-identifier="org.eclipse.jst.jee.ui" url="features/org.eclipse.jst.enterprise_ui.feature_3.29.0.v202302070745/" version="3.29.0.v202302070745">
+</feature>
+<feature id="org.eclipse.datatools.enablement.oda.feature" plugin-identifier="org.eclipse.datatools.enablement.oda.xml" url="features/org.eclipse.datatools.enablement.oda.feature_1.14.102.201911221603/" version="1.14.102.201911221603">
+</feature>
+<feature id="com.ibm.etools.aries.maven.core.feature" url="features/com.ibm.etools.aries.maven.core.feature_1.5.250.v20230524_2057/" version="1.5.250.v20230524_2057">
+</feature>
+<feature id="org.eclipse.jst.ws.jaxws.dom.feature" url="features/org.eclipse.jst.ws.jaxws.dom.feature_1.0.500.v202206270222/" version="1.0.500.v202206270222">
+</feature>
+<feature id="org.eclipse.jst.ws.axis2tools.feature" plugin-identifier="org.eclipse.jst.ws.axis2.ui" url="features/org.eclipse.jst.ws.axis2tools.feature_1.1.401.v201909051708/" version="1.1.401.v201909051708">
+</feature>
+<feature id="com.ibm.websphere.wdt.product.site.fe" url="features/com.ibm.websphere.wdt.product.site.fe_2.0.30.v20230524_2057/" version="2.0.30.v20230524_2057">
+</feature>
+<feature id="org.eclipse.platform" url="features/org.eclipse.platform_4.27.0.v20230302-0300/" version="4.27.0.v20230302-0300">
+</feature>
+<feature id="com.ibm.rad.nav.doc.feature" url="features/com.ibm.rad.nav.doc.feature_7.3.40.v20130526_2251/" version="7.3.40.v20130526_2251">
+</feature>
+<feature id="com.ibm.etools.annotations.javaee.feature" url="features/com.ibm.etools.annotations.javaee.feature_1.0.301.v20230524_2057/" version="1.0.301.v20230524_2057">
+</feature>
+<feature id="org.eclipse.emf.ecore.edit" url="features/org.eclipse.emf.ecore.edit_2.16.0.v20230211-1150/" version="2.16.0.v20230211-1150">
+</feature>
+<feature id="org.eclipse.e4.rcp" url="features/org.eclipse.e4.rcp_4.27.0.v20230220-1431/" version="4.27.0.v20230220-1431">
+</feature>
+<feature id="org.eclipse.jpt.jpa.eclipselink.feature" plugin-identifier="org.eclipse.jpt.jpa.eclipselink.branding" url="features/org.eclipse.jpt.jpa.eclipselink.feature_3.4.101.v202301061019/" version="3.4.101.v202301061019">
+</feature>
+<feature id="com.ibm.osgi.wdt.v85.feature" url="features/com.ibm.osgi.wdt.v85.feature_1.6.0.v20230524_2057/" version="1.6.0.v20230524_2057">
+</feature>
+<feature id="org.eclipse.emf.mapping.ecore" url="features/org.eclipse.emf.mapping.ecore_2.14.0.v20230211-1150/" version="2.14.0.v20230211-1150">
+</feature>
+<feature id="com.ibm.etools.restapi.documentation.feature" url="features/com.ibm.etools.restapi.documentation.feature_1.0.601.v20230524_2057/" version="1.0.601.v20230524_2057">
+</feature>
+<feature id="org.eclipse.datatools.enablement.ingres.feature" plugin-identifier="org.eclipse.datatools.enablement.finfo" url="features/org.eclipse.datatools.enablement.ingres.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.jboss.tools.stacks.core.feature" plugin-identifier="org.jboss.tools.stacks.core" url="features/org.jboss.tools.stacks.core.feature_1.4.200.v20210628-0724/" version="1.4.200.v20210628-0724">
+</feature>
+<feature id="com.ibm.ws.ast.base.common" url="features/com.ibm.ws.ast.base.common_1.3.1.v20230524_2057/" version="1.3.1.v20230524_2057">
+</feature>
+<feature id="org.eclipse.mylyn.wikitext.editors_feature" plugin-identifier="org.eclipse.mylyn.wikitext" url="features/org.eclipse.mylyn.wikitext.editors_feature_3.0.46.202301111837/" version="3.0.46.202301111837">
+</feature>
+<feature id="org.eclipse.emf.codegen" url="features/org.eclipse.emf.codegen_2.24.0.v20230211-1150/" version="2.24.0.v20230211-1150">
+</feature>
+<feature id="org.eclipse.m2e.logback.feature" plugin-identifier="org.eclipse.m2e.core" url="features/org.eclipse.m2e.logback.feature_2.1.1.20230106-1511/" version="2.1.1.20230106-1511">
+</feature>
+<feature id="org.eclipse.wst.xml_ui.feature" plugin-identifier="org.eclipse.wst.xml.ui" url="features/org.eclipse.wst.xml_ui.feature_3.29.0.v202212250111/" version="3.29.0.v202212250111">
+</feature>
+<feature id="org.eclipse.datatools.doc.user" url="features/org.eclipse.datatools.doc.user_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.emf" url="features/org.eclipse.emf_2.35.0.v20230829-0934/" version="2.35.0.v20230829-0934">
+</feature>
+<feature id="org.eclipse.wst.web_js_support.feature" url="features/org.eclipse.wst.web_js_support.feature_3.22.0.v202211200019/" version="3.22.0.v202211200019">
+</feature>
+<feature id="org.jd.ide.eclipse.feature" plugin-identifier="org.jd.ide.eclipse.plugin" url="features/org.jd.ide.eclipse.feature_2.0.0/" version="2.0.0">
+</feature>
+<feature id="org.eclipse.epp.package.jee.feature" plugin-identifier="org.eclipse.epp.package.jee" url="features/org.eclipse.epp.package.jee.feature_4.27.0.20230309-1200/" version="4.27.0.20230309-1200">
+</feature>
+<feature id="com.ibm.etools.webtools.flatui.feature" url="features/com.ibm.etools.webtools.flatui.feature_1.0.1.v20210329_1334/" version="1.0.1.v20210329_1334">
+</feature>
+<feature id="org.eclipse.tm.terminal.connector.local.feature" url="features/org.eclipse.tm.terminal.connector.local.feature_11.1.0.202212091724/" version="11.1.0.202212091724">
+</feature>
+<feature id="com.ibm.rad.legal.doc.feature" url="features/com.ibm.rad.legal.doc.feature_1.0.20.v20130501_1757/" version="1.0.20.v20130501_1757">
+</feature>
+<feature id="org.jboss.tools.runtime.core.feature" plugin-identifier="org.jboss.tools.runtime.core" url="features/org.jboss.tools.runtime.core.feature_3.5.300.v20220704-1257/" version="3.5.300.v20220704-1257">
+</feature>
+<feature id="org.eclipse.draw2d" url="features/org.eclipse.draw2d_3.17.0.202308311129/" version="3.17.0.202308311129">
+</feature>
+<feature id="org.eclipse.eclemma.feature" plugin-identifier="org.eclipse.eclemma.ui" url="features/org.eclipse.eclemma.feature_3.1.6.202206011447/" version="3.1.6.202206011447">
+</feature>
+<feature id="org.eclipse.epp.package.common.feature" url="features/org.eclipse.epp.package.common.feature_4.27.0.20230309-1200/" version="4.27.0.20230309-1200">
+</feature>
+<feature id="com.ibm.etools.aries.rad.ext.core.feature" url="features/com.ibm.etools.aries.rad.ext.core.feature_1.6.0.v20230524_2057/" version="1.6.0.v20230524_2057">
+</feature>
+<feature id="com.ibm.ws.ast.jythontools" url="features/com.ibm.ws.ast.jythontools_6.1.200.v20230524_2057/" version="6.1.200.v20230524_2057">
+</feature>
+<feature id="org.eclipse.jst.web_userdoc.feature" url="features/org.eclipse.jst.web_userdoc.feature_3.6.1.v201908261515/" version="3.6.1.v201908261515">
+</feature>
+<feature id="com.ibm.ws.ast.base.webservices" url="features/com.ibm.ws.ast.base.webservices_2.0.0.v20230524_2057/" version="2.0.0.v20230524_2057">
+</feature>
+<feature id="com.ibm.ws.st.was.tools.common.ui" url="features/com.ibm.ws.st.was.tools.common.ui_1.0.3.v2023-03-06_1555/" version="1.0.3.v2023-03-06_1555">
+</feature>
+<feature id="org.eclipse.jst.server_adapters.feature" url="features/org.eclipse.jst.server_adapters.feature_3.2.800.v202301120749/" version="3.2.800.v202301120749">
+</feature>
+<feature id="org.eclipse.jst.webpageeditor.feature" url="features/org.eclipse.jst.webpageeditor.feature_2.10.0.v202301080219/" version="2.10.0.v202301080219">
+</feature>
+<feature id="com.ibm.etools.aries.websphere.core.feature" url="features/com.ibm.etools.aries.websphere.core.feature_1.7.0.v20230524_2057/" version="1.7.0.v20230524_2057">
+</feature>
+<feature id="com.ibm.websphere.wdt.dependency.eclipse47" url="features/com.ibm.websphere.wdt.dependency.eclipse47_1.0.1.v20230524_2057/" version="1.0.1.v20230524_2057">
+</feature>
+<feature id="org.eclipse.equinox.p2.discovery.feature" url="features/org.eclipse.equinox.p2.discovery.feature_1.3.0.v20230322-1009/" version="1.3.0.v20230322-1009">
+</feature>
+<feature id="com.ibm.etools.webservice.discovery.core" url="features/com.ibm.etools.webservice.discovery.core_7.100.0.v20230524_2057/" version="7.100.0.v20230524_2057">
+</feature>
+<feature id="org.eclipse.equinox.p2.rcp.feature" url="features/org.eclipse.equinox.p2.rcp.feature_1.4.1900.v20230120-0604/" version="1.4.1900.v20230120-0604">
+</feature>
+<feature id="org.eclipse.jst.web_core.feature" url="features/org.eclipse.jst.web_core.feature_3.30.0.v202304062050/" version="3.30.0.v202304062050">
+</feature>
+<feature id="org.eclipse.epp.mpc" plugin-identifier="org.eclipse.epp.mpc.ui" url="features/org.eclipse.epp.mpc_1.10.1.v20221110-1841/" version="1.10.1.v20221110-1841">
+</feature>
+<feature id="com.ibm.etools.wtp.extensions.feature" url="features/com.ibm.etools.wtp.extensions.feature_1.0.200.v20230524_2057/" version="1.0.200.v20230524_2057">
+</feature>
+<feature id="org.eclipse.wst.ws_core.feature" url="features/org.eclipse.wst.ws_core.feature_3.30.0.v202304290519/" version="3.30.0.v202304290519">
+</feature>
+<feature id="com.ibm.wdt.ast.ws.tools.feature" plugin-identifier="com.ibm.etools.webservice.was.core" url="features/com.ibm.wdt.ast.ws.tools.feature_2023.0.100.v20230524_2057/" version="2023.0.100.v20230524_2057">
+</feature>
+<feature id="com.ibm.ws.st.tools.common.ui" url="features/com.ibm.ws.st.tools.common.ui_1.0.27.v20230524_2057/" version="1.0.27.v20230524_2057">
+</feature>
+<feature id="org.eclipse.pde" url="features/org.eclipse.pde_3.14.1500.v20230302-0300/" version="3.14.1500.v20230302-0300">
+</feature>
+<feature id="org.eclipse.wst.ws_userdoc.feature" url="features/org.eclipse.wst.ws_userdoc.feature_3.1.501.v201909051708/" version="3.1.501.v201909051708">
+</feature>
+<feature id="org.eclipse.datatools.sqldevtools.parsers.feature" plugin-identifier="org.eclipse.datatools.sqltools.parsers.sql" url="features/org.eclipse.datatools.sqldevtools.parsers.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="com.ibm.etools.webservice.gsc.feature" url="features/com.ibm.etools.webservice.gsc.feature_1.0.300.v20230524_2057/" version="1.0.300.v20230524_2057">
+</feature>
+<feature id="org.eclipse.m2e.wtp.jaxrs.feature" plugin-identifier="org.eclipse.m2e.wtp.jaxrs" url="features/org.eclipse.m2e.wtp.jaxrs.feature_1.6.0.20230118-0812/" version="1.6.0.20230118-0812">
+</feature>
+<feature id="org.eclipse.datatools.sqldevtools.ddlgen.feature" plugin-identifier="org.eclipse.datatools.sqltools.ddlgen.ui" url="features/org.eclipse.datatools.sqldevtools.ddlgen.feature_1.14.201.202107090755/" version="1.14.201.202107090755">
+</feature>
+<feature id="org.eclipse.jgit.ssh.apache" url="features/org.eclipse.jgit.ssh.apache_6.5.0.202303070854-r/" version="6.5.0.202303070854-r">
+</feature>
+<feature id="com.ibm.jee.jpa.core.feature.eclipse43" url="features/com.ibm.jee.jpa.core.feature.eclipse43_1.400.251.v20230524_2057/" version="1.400.251.v20230524_2057">
+</feature>
+<feature id="org.eclipse.jst.enterprise_core.feature" url="features/org.eclipse.jst.enterprise_core.feature_3.31.0.v202308010354/" version="3.31.0.v202308010354">
+</feature>
+<feature id="com.ibm.etools.aries.websphere.v85.ui.feature" url="features/com.ibm.etools.aries.websphere.v85.ui.feature_1.5.200.v20230524_2057/" version="1.5.200.v20230524_2057">
+</feature>
+<feature id="org.eclipse.jst.jsf.apache.trinidad.tagsupport.feature" url="features/org.eclipse.jst.jsf.apache.trinidad.tagsupport.feature_2.6.1.v201902121810/" version="2.6.1.v201902121810">
+</feature>
+<feature id="org.eclipse.wst.server_userdoc.feature" url="features/org.eclipse.wst.server_userdoc.feature_3.3.300.v201901310132/" version="3.3.300.v201901310132">
+</feature>
+<feature id="org.jboss.ide.eclipse.as.feature" plugin-identifier="org.jboss.ide.eclipse.as.ui" url="features/org.jboss.ide.eclipse.as.feature_3.10.0.v20221212-1947/" version="3.10.0.v20221212-1947">
+</feature>
+<feature id="com.ibm.devtools.cshelp.feature" url="features/com.ibm.devtools.cshelp.feature_1.0.500.v20130514_1745/" version="1.0.500.v20130514_1745">
+</feature>
+<feature id="com.ibm.wdt.install.feature" url="features/com.ibm.wdt.install.feature_1.0.3.v20230524_2057/" version="1.0.3.v20230524_2057">
+</feature>
+<feature id="org.eclipse.tm.terminal.control.feature" plugin-identifier="org.eclipse.tm.terminal.control" url="features/org.eclipse.tm.terminal.control.feature_11.1.0.202212091724/" version="11.1.0.202212091724">
+</feature>
+<feature id="org.eclipse.jst.server_core.feature" url="features/org.eclipse.jst.server_core.feature_3.4.600.v202308172116/" version="3.4.600.v202308172116">
+</feature>
+<feature id="org.eclipse.equinox.p2.extras.feature" url="features/org.eclipse.equinox.p2.extras.feature_1.4.1900.v20230120-0604/" version="1.4.1900.v20230120-0604">
+</feature>
+<feature id="com.ibm.debug.jython.feature" url="features/com.ibm.debug.jython.feature_7.2.400.v20150205_2035/" version="7.2.400.v20150205_2035">
+</feature>
+<feature id="com.ibm.j2ee.cshelp.feature" url="features/com.ibm.j2ee.cshelp.feature_6.1.1.v20130130_1011/" version="6.1.1.v20130130_1011">
+</feature>
+<feature id="com.ibm.etools.aries.ui.feature" url="features/com.ibm.etools.aries.ui.feature_1.7.600.v20230524_2057/" version="1.7.600.v20230524_2057">
+</feature>
+<feature id="com.ibm.ws.ast.wsfp.common" url="features/com.ibm.ws.ast.wsfp.common_2.100.101.v20230524_2057/" version="2.100.101.v20230524_2057">
+</feature>
+<feature id="org.eclipse.tm.terminal.feature" plugin-identifier="org.eclipse.tm.terminal.view.core" url="features/org.eclipse.tm.terminal.feature_11.1.0.202212091724/" version="11.1.0.202212091724">
+</feature>
+<feature id="org.jboss.ide.eclipse.as.jmx.integration.feature" plugin-identifier="org.jboss.ide.eclipse.as.jmx.integration" url="features/org.jboss.ide.eclipse.as.jmx.integration.feature_3.10.0.v20221212-1947/" version="3.10.0.v20221212-1947">
+</feature>
+<feature id="org.eclipse.emf.codegen.ecore.ui" url="features/org.eclipse.emf.codegen.ecore.ui_2.35.0.v20230622-1149/" version="2.35.0.v20230622-1149">
+</feature>
+<feature id="org.eclipse.emf.ecore.editor" url="features/org.eclipse.emf.ecore.editor_2.19.0.v20230224-1122/" version="2.19.0.v20230224-1122">
+</feature>
+<feature id="com.ibm.ccl.preferenceharvester.feature" url="features/com.ibm.ccl.preferenceharvester.feature_1.3.0.v20130508_2218/" version="1.3.0.v20130508_2218">
+</feature>
+<feature id="org.eclipse.wst.json_core.feature" url="features/org.eclipse.wst.json_core.feature_1.1.8.v202211200019/" version="1.1.8.v202211200019">
+</feature>
+<feature id="org.eclipse.datatools.enablement.oracle.feature" plugin-identifier="org.eclipse.datatools.enablement.finfo" url="features/org.eclipse.datatools.enablement.oracle.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.jdt.bcoview.feature" url="features/org.eclipse.jdt.bcoview.feature_1.1.0.v20230117-1348/" version="1.1.0.v20230117-1348">
+</feature>
+<feature id="org.eclipse.emf.databinding" url="features/org.eclipse.emf.databinding_1.10.0.v20230211-1150/" version="1.10.0.v20230211-1150">
+</feature>
+<feature id="org.eclipse.datatools.enablement.sap.feature" plugin-identifier="org.eclipse.datatools.enablement.finfo" url="features/org.eclipse.datatools.enablement.sap.feature_1.14.102.201911250848/" version="1.14.102.201911250848">
+</feature>
+<feature id="org.eclipse.wst.xml.xpath2.processor.feature" plugin-identifier="org.eclipse.wst.xml.xpath2" url="features/org.eclipse.wst.xml.xpath2.processor.feature_2.0.400.v202211200019/" version="2.0.400.v202211200019">
+</feature>
+<feature id="com.ibm.wdt.doc.feature" url="features/com.ibm.wdt.doc.feature_1.0.2.v20230524_2057/" version="1.0.2.v20230524_2057">
+</feature>
+<feature id="org.eclipse.oomph.setup.core" url="features/org.eclipse.oomph.setup.core_1.26.0.v20230204-0932/" version="1.26.0.v20230204-0932">
+</feature>
+</site>
+</config>
